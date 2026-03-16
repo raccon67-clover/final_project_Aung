@@ -1,0 +1,222 @@
+/*HEAD >:)*/
+a{
+    color: white;
+    text-decoration: none;
+}
+
+a:hover{
+    font-size: larger;
+    transition: 0.2s;
+    color: rgb(0, 255, 72);
+}
+
+.nav{
+    padding: 30px;
+    background-color: rgba(0, 0, 0, 0.842);
+    color: white;
+    border-radius: 80px;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    gap: 55%;
+    height: 40px;
+    max-height: 40px;
+    width: 90%;
+}
+
+.logo{
+    margin-left: 35px;
+    justify-content: center;
+}
+
+.db{
+    display: flex;
+    gap: 50px;
+    margin-right: 30px;
+    list-style: none;
+}
+
+.head{
+    display: flex;
+    justify-content: center;
+    padding: 5px;
+}
+
+
+
+
+/* Admin Page Design */
+body{
+    background-image: url(/final_project/img/admin.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.card_admin{
+    font-size: larger;
+    padding: 10px;
+    background-color: rgba(0, 0, 0, 0.699);
+    color: white;
+    margin: 20px;
+    width: 400px;
+    border-radius: 12px;
+    align-items: center;
+    display: block;
+    text-align: center;
+}
+
+.card2{
+    padding: 20px;
+    height: auto;
+    width: 400px;
+    background-color: rgba(0, 0, 0, 0.8);
+    border-radius: 30px;
+    border: none;
+    text-align: center;
+    color: white;
+}
+
+.card_{
+    padding: 20px;
+    height: auto;
+    width: 400px;
+    background-color: rgba(0, 0, 0, 0.8);
+    border-radius: 30px;
+    border: none;
+    text-align: center;
+    color: white;
+}
+
+
+
+.table{
+    padding: 20px;
+    background-color: white;
+    color: black;
+    vertical-align: middle;
+}
+
+table{
+    border-radius: 5px;
+    width: 100%;
+}
+
+th{
+    border: 1px solid black;
+    border-radius: 30px;
+    text-align: center;
+    padding: 10px;
+}
+
+td{
+    text-align: center;
+    padding: 10px;
+}
+
+.inline{
+    display: flex;
+    gap: 12px;
+}
+
+.body{
+    padding: 40px;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+
+.card{
+    font-size: larger;
+    width: auto;
+    background-color: rgba(0, 0, 0, 0.803);
+    justify-content: center;
+    border-radius: 12px;
+    color: white;
+    padding: 20px;
+}
+
+input[type="text"]{
+    margin: 10px;
+    width: 360px;
+    height: 30px;
+    border-radius: 12px;
+    padding: 2px;
+    border: none;
+}
+
+h4{
+    font-size: larger;
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(28, 44, 45);
+    
+}
+
+label{
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    margin-left: 10px;
+
+}
+
+.center{
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+
+.img{
+
+    border: none;
+    border-radius: 120px;
+    justify-content: center;
+    display: flex;
+    height: 300px;
+    width: auto;
+    margin: 20px;   
+    padding: 10px;
+
+}
+
+button[name="view"]{
+    background-color: rgb(0, 255, 110);
+    color: white;
+    width: 140px;
+    height: 60px;
+    border: none;
+    border-radius: 12px;
+    font-size: larger;
+    font-weight: bold;
+    cursor: pointer;
+    margin-bottom: 10px;
+}
+
+button[name="view"]:hover{
+  transform: scale(1.1);
+  transition: 0.2s;
+  background-color: aquamarine;
+  color: cadetblue;
+}
+
+button{
+   background-color: rgb(8, 70, 152);
+    color: white;
+    width: 100px;
+    height: 40px;
+    border: none;
+    border-radius: 12px;
+    font-size: larger;
+    font-weight: bold;
+    cursor: pointer;
+    margin-bottom: 10px; 
+}
+
+button:hover{
+  transform: scale(1.1);
+  transition: 0.2s;
+  background-color: rgb(87, 156, 246);
+  color: rgb(42, 38, 96);
+}
+
+
